@@ -15,6 +15,10 @@ Send me your website and I'll reply within two business days with the top 5 thin
 
 **[Get your free check](https://starvisible.com)** or write to [alex@starvisible.com](mailto:alex@starvisible.com)
 
+### A free tool I made
+
+**[Clip Relay](https://github.com/alexgcorp-coder/clip-relay)** turns short video clips into one longer video. The last picture of each clip becomes the first picture of the next. It works from the terminal, or as a skill for Google Antigravity and Claude Code.
+
 ### Find me
 
 [Website](https://starvisible.com) · [LinkedIn](https://www.linkedin.com/in/alexander-gincu) · [YouTube](https://www.youtube.com/@starvisibleseo) · [Instagram](https://www.instagram.com/starvisible.seo/)
