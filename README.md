@@ -18,6 +18,7 @@ Send me your website and I'll reply within two business days with the top 5 thin
 ### Free tools I made
 
 **[Clip Relay](https://github.com/alexgcorp-coder/clip-relay)** turns short video clips into one longer video. The last picture of each clip becomes the first picture of the next.
+
 **[Site Check](https://github.com/alexgcorp-coder/site-check)** checks a whole website with one command: broken links, old prices, phone numbers and emails, and Google titles and descriptions.
 
 **[Mac Tidy](https://github.com/alexgcorp-coder/mac-tidy)** finds big files, exact copies and messy folders on a Mac. It can sort a folder and undo it, and it never deletes anything.
