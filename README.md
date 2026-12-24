@@ -15,9 +15,14 @@ Send me your website and I'll reply within two business days with the top 5 thin
 
 **[Get your free check](https://starvisible.com)** or write to [alex@starvisible.com](mailto:alex@starvisible.com)
 
-### A free tool I made
+### Free tools I made
 
-**[Clip Relay](https://github.com/alexgcorp-coder/clip-relay)** turns short video clips into one longer video. The last picture of each clip becomes the first picture of the next. It works from the terminal, or as a skill for Google Antigravity and Claude Code.
+**[Clip Relay](https://github.com/alexgcorp-coder/clip-relay)** turns short video clips into one longer video. The last picture of each clip becomes the first picture of the next.
+**[Site Check](https://github.com/alexgcorp-coder/site-check)** checks a whole website with one command: broken links, old prices, phone numbers and emails, and Google titles and descriptions.
+
+**[Mac Tidy](https://github.com/alexgcorp-coder/mac-tidy)** finds big files, exact copies and messy folders on a Mac. It can sort a folder and undo it, and it never deletes anything.
+
+All three work from the terminal, or as skills for Google Antigravity and Claude Code.
 
 ### Find me
 
