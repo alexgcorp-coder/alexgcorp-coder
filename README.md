@@ -23,7 +23,11 @@ Send me your website and I'll reply within two business days with the top 5 thin
 
 **[Mac Tidy](https://github.com/alexgcorp-coder/mac-tidy)** finds big files, exact copies and messy folders on a Mac. It can sort a folder and undo it, and it never deletes anything.
 
-All three work from the terminal, or as skills for Google Antigravity and Claude Code.
+**[Toon Relay](https://github.com/alexgcorp-coder/toon-relay)** turns a script and paintings into an animated film of 2 to 4 minutes. The people in the paintings talk, blink and move.
+
+**[Episode Kitchen](https://github.com/alexgcorp-coder/episode-kitchen)** is a recipe for making an animated series, one episode after the other, with the same faces, voices and checks every time.
+
+The first four work from the terminal, or as skills for Google Antigravity and Claude Code. Episode Kitchen is a skill only, without a program.
 
 ### Find me
 
